@@ -1,0 +1,13 @@
+{
+  "Stripe": {
+    "SecretKey": "YOUR_STRIPE_SECRET_KEY_HERE"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
+

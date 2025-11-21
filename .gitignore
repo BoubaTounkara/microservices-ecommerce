@@ -1,0 +1,25 @@
+## Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio cache/options
+.vs/
+.vscode/
+
+## Rider
+.idea/
+
+## Application settings with secrets
+**/bin/**/appsettings.json
+**/obj/**/appsettings.json
+appsettings.Production.json
+

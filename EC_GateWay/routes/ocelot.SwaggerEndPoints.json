@@ -1,0 +1,64 @@
+﻿{
+  "SwaggerEndPoints": [
+    {
+      "Key": "produits",
+      "Config": [
+        {
+          "Name": "Produits API",
+          "Version": "v1",
+          "Url": "http://localhost:5001/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "utilisateurs",
+      "Config": [
+        {
+          "Name": "Utilisateurs API",
+          "Version": "v1",
+          "Url": "http://localhost:5002/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "commandes",
+      "Config": [
+        {
+          "Name": "Commandes API",
+          "Version": "v1",
+          "Url": "http://localhost:5003/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "panier",
+      "Config": [
+        {
+          "Name": "Panier API",
+          "Version": "v1",
+          "Url": "http://localhost:5004/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "paiement",
+      "Config": [
+        {
+          "Name": "Paiement API",
+          "Version": "v1",
+          "Url": "http://localhost:5005/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "authentification",
+      "Config": [
+        {
+          "Name": "Authentification API",
+          "Version": "v1",
+          "Url": "http://localhost:5006/swagger/v1/swagger.json"
+        }
+      ]
+    }
+  ]
+}

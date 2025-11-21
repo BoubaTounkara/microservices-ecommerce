@@ -1,0 +1,6 @@
+@EC_GateWay_HostAddress = http://localhost:5013
+
+GET {{EC_GateWay_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

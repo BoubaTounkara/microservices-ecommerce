@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EC_GateWay", "EC_GateWay\EC_GateWay.csproj", "{1712EC71-B805-47B8-9377-E13B3EDEBDF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EC_Product_Service", "EC_Product_Service\EC_Product_Service.csproj", "{0E63FDFC-7597-447A-92EC-8898538F5954}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EC_Auth_Service", "EC_Auth_Service\EC_Auth_Service.csproj", "{9536CBE2-EE2C-4D40-B08E-4DA742AD61F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EC_Order_Service", "EC_Order_Service\EC_Order_Service.csproj", "{12AE4152-4C2C-460D-82A9-6EB28BEA7365}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EC_Cart_Service", "EC_Cart_Service\EC_Cart_Service.csproj", "{F91B017A-4305-4084-BED2-D6FE9D2A4179}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EC_Payment_Service", "EC_Payment_Service\EC_Payment_Service.csproj", "{8FD83F98-F6C7-4E58-9BAE-415039320B0F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EC_User_Service", "EC_User_Service\EC_User_Service.csproj", "{C9A692AB-7593-4263-BBE8-C4268A6E2480}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1712EC71-B805-47B8-9377-E13B3EDEBDF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1712EC71-B805-47B8-9377-E13B3EDEBDF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1712EC71-B805-47B8-9377-E13B3EDEBDF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1712EC71-B805-47B8-9377-E13B3EDEBDF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E63FDFC-7597-447A-92EC-8898538F5954}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E63FDFC-7597-447A-92EC-8898538F5954}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E63FDFC-7597-447A-92EC-8898538F5954}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E63FDFC-7597-447A-92EC-8898538F5954}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9536CBE2-EE2C-4D40-B08E-4DA742AD61F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9536CBE2-EE2C-4D40-B08E-4DA742AD61F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9536CBE2-EE2C-4D40-B08E-4DA742AD61F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9536CBE2-EE2C-4D40-B08E-4DA742AD61F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12AE4152-4C2C-460D-82A9-6EB28BEA7365}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12AE4152-4C2C-460D-82A9-6EB28BEA7365}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12AE4152-4C2C-460D-82A9-6EB28BEA7365}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12AE4152-4C2C-460D-82A9-6EB28BEA7365}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F91B017A-4305-4084-BED2-D6FE9D2A4179}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F91B017A-4305-4084-BED2-D6FE9D2A4179}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F91B017A-4305-4084-BED2-D6FE9D2A4179}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F91B017A-4305-4084-BED2-D6FE9D2A4179}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FD83F98-F6C7-4E58-9BAE-415039320B0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FD83F98-F6C7-4E58-9BAE-415039320B0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FD83F98-F6C7-4E58-9BAE-415039320B0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FD83F98-F6C7-4E58-9BAE-415039320B0F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9A692AB-7593-4263-BBE8-C4268A6E2480}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9A692AB-7593-4263-BBE8-C4268A6E2480}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9A692AB-7593-4263-BBE8-C4268A6E2480}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9A692AB-7593-4263-BBE8-C4268A6E2480}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F227F54D-4C87-4886-8CF0-F50336CA190C}
+	EndGlobalSection
+EndGlobal
