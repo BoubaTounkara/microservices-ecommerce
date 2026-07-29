@@ -3,7 +3,7 @@
     "Default": "Server=(localdb)\\MSSQLLocalDB;Database=users_db;Trusted_Connection=True;"
   },
   "Jwt": {
-    "Key": "***REMOVED***",
+    "Key": "VOTRE_CLE_JWT_ICI_MIN_32_CARACTERES",
     "Issuer": "EC_Auth_Service",
     "Audience": "EC_Clients"
   }

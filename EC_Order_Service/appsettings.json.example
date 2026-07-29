@@ -1,9 +1,9 @@
 {
   "ConnectionStrings": {
-    "Default": "Server=(localdb)\\mssqllocaldb;Database=cart_db;Trusted_Connection=True;"
+    "Default": "Server=(localdb)\\mssqllocaldb;Database=orders_db;Trusted_Connection=True;"
   },
   "Jwt": {
-    "Key": "***REMOVED***",
+    "Key": "VOTRE_CLE_JWT_ICI_MIN_32_CARACTERES",
     "Issuer": "EC_Auth_Service",
     "Audience": "EC_Clients"
   },

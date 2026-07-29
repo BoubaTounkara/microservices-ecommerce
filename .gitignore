@@ -19,7 +19,10 @@ obj/
 .idea/
 
 ## Application settings with secrets
-**/bin/**/appsettings.json
-**/obj/**/appsettings.json
+## Les vrais fichiers de configuration ne sont PAS versionnes.
+## Copier les modeles *.example et y renseigner vos secrets.
+appsettings.json
+appsettings.Development.json
 appsettings.Production.json
+!appsettings.json.example
 

@@ -1,9 +1,9 @@
 {
   "ConnectionStrings": {
-    "Default": "Server=(localdb)\\MSSQLLocalDB;Database=products_db;Trusted_Connection=True;"
+    "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=auth_db;Trusted_Connection=True;"
   },
   "Jwt": {
-    "Key": "***REMOVED***",
+    "Key": "VOTRE_CLE_JWT_ICI_MIN_32_CARACTERES",
     "Issuer": "EC_Auth_Service",
     "Audience": "EC_Clients"
   },
